@@ -1,0 +1,8 @@
+Customer Churn Requirements
+
+Pandas
+NumPy
+Matplotlib
+Seaborn
+Scikit-learn
+
